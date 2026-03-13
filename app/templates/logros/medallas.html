@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+
+{% block title %}Logros y Medallas{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="mb-4">Mis Logros y Medallas</h1>
+    
+    <!-- Resumen de medallas -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card text-center bg-warning">
+                <div class="card-body">
+                    <i class="bi bi-trophy-fill display-4"></i>
+                    <h3>{{ current_user.medallas_oro }}</h3>
+                    <p>Oro</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center bg-secondary text-white">
+                <div class="card-body">
+                    <i class="bi bi-trophy-fill display-4"></i>
+                    <h3>{{ current_user.medallas_plata }}</h3>
+                    <p>Plata</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center" style="background-color: #cd7f32; color: white;">
+                <div class="card-body">
+                    <i class="bi bi-trophy-fill display-4"></i>
+                    <h3>{{ current_user.medallas_bronce }}</h3>
+                    <p>Bronce</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center bg-info text-white">
+                <div class="card-body">
+                    <i class="bi bi-gem display-4"></i>
+                    <h3>{{ current_user.medallas_platino }}</h3>
+                    <p>Platino</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Logros por categoría -->
+    {% for categoria, logros_cat in logros_por_categoria.items() %}
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">
+            <h5 class="mb-0">{{ categoria }}</h5>
+        </div>
+        <div class="card-body">
+            <div class="row">
+                {% for logro in logros_cat %}
+                <div class="col-md-4 mb-3">
+                    <div class="card h-100 {% if logro.id in obtenidos_ids %}border-success border-3{% endif %}">
+                        <div class="card-header bg-{% if logro.medalla == 'oro' %}warning{% elif logro.medalla == 'plata' %}secondary{% elif logro.medalla == 'platino' %}info{% else %}bronce{% endif %} text-white">
+                            <h6 class="mb-0">
+                                <i class="bi {{ logro.icono }}"></i> {{ logro.nombre }}
+                            </h6>
+                        </div>
+                        <div class="card-body">
+                            <p class="small">{{ logro.descripcion }}</p>
+                            {% if logro.id in obtenidos_ids %}
+                                <span class="badge bg-success">Obtenido</span>
+                                <small class="text-muted d-block mt-2">
+                                    {{ LogroUsuario.query.filter_by(usuario_id=current_user.id, logro_id=logro.id).first().fecha_obtenido.strftime('%d/%m/%Y') }}
+                                </small>
+                            {% else %}
+                                <span class="badge bg-secondary">Bloqueado</span>
+                                {% if logro.ejercicios_requeridos %}
+                                    <small class="text-muted d-block mt-2">
+                                        Progreso: {{ current_user.ejercicios_acertados }}/{{ logro.ejercicios_requeridos }}
+                                    </small>
+                                {% endif %}
+                                {% if logro.racha_requerida %}
+                                    <small class="text-muted d-block mt-2">
+                                        Racha: {{ current_user.mejor_racha }}/{{ logro.racha_requerida }}
+                                    </small>
+                                {% endif %}
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+<style>
+.bg-bronce { background-color: #cd7f32; }
+</style>
+{% endblock %}

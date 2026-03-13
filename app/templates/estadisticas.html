@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+
+{% block title %}Estadísticas - {{ current_user.username }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="mb-4">Estadísticas Detalladas</h1>
+    
+    <div class="row">
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">Progreso Semanal</h5>
+                </div>
+                <div class="card-body">
+                    <canvas id="progresoSemanal" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6 mb-4">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0">Aciertos por Dificultad</h5>
+                </div>
+                <div class="card-body">
+                    <canvas id="aciertosDificultad" height="200"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row">
+        <div class="col-md-12 mb-4">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0">Resumen General</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        <div class="col-md-3 text-center">
+                            <h3>{{ current_user.practicas_completadas }}</h3>
+                            <p>Prácticas totales</p>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <h3>{{ current_user.ejercicios_totales }}</h3>
+                            <p>Ejercicios realizados</p>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <h3>{{ current_user.ejercicios_acertados }}</h3>
+                            <p>Ejercicios acertados</p>
+                        </div>
+                        <div class="col-md-3 text-center">
+                            <h3>{{ "%.1f"|format(current_user.tiempo_total / 60) }} min</h3>
+                            <p>Tiempo total practicado</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+// Gráfico de progreso semanal
+const ctxSemanal = document.getElementById('progresoSemanal').getContext('2d');
+new Chart(ctxSemanal, {
+    type: 'line',
+    data: {
+        labels: {{ semana|tojson }},
+        datasets: [{
+            label: 'Ejercicios completados',
+            data: {{ progreso_semanal|tojson }},
+            borderColor: 'rgb(75, 192, 192)',
+            tension: 0.1
+        }]
+    },
+    options: {
+        responsive: true,
+        scales: {
+            y: {
+                beginAtZero: true
+            }
+        }
+    }
+});
+
+// Gráfico de aciertos por dificultad
+const ctxDificultad = document.getElementById('aciertosDificultad').getContext('2d');
+new Chart(ctxDificultad, {
+    type: 'bar',
+    data: {
+        labels: ['Fácil', 'Intermedio', 'Avanzado'],
+        datasets: [{
+            label: 'Aciertos',
+            data: [
+                {{ stats_dificultad[1]['acertados'] }},
+                {{ stats_dificultad[2]['acertados'] }},
+                {{ stats_dificultad[3]['acertados'] }}
+            ],
+            backgroundColor: ['#28a745', '#ffc107', '#dc3545']
+        }]
+    },
+    options: {
+        responsive: true,
+        scales: {
+            y: {
+                beginAtZero: true
+            }
+        }
+    }
+});
+</script>
+{% endblock %}

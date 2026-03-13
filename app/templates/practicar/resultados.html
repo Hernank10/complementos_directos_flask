@@ -1,0 +1,128 @@
+{% extends "base.html" %}
+
+{% block title %}Resultados{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow text-center">
+                <div class="card-header bg-{{ 'success' if porcentaje >= 70 else 'warning' if porcentaje >= 50 else 'danger' }} text-white">
+                    <h3 class="mb-0">Resultados de la Práctica</h3>
+                </div>
+                
+                <div class="card-body py-5">
+                    <!-- Puntuación principal -->
+                    <div class="display-1 mb-4">
+                        {{ aciertos }}/{{ total }}
+                    </div>
+                    
+                    <h2 class="mb-3">{{ "%.1f"|format(porcentaje) }}%</h2>
+                    
+                    <!-- Estrellas obtenidas -->
+                    <div class="mb-4">
+                        {% for i in range(estrellas) %}
+                            <i class="bi bi-star-fill text-warning display-6"></i>
+                        {% endfor %}
+                        {% for i in range(3 - estrellas) %}
+                            <i class="bi bi-star text-secondary display-6"></i>
+                        {% endfor %}
+                    </div>
+                    
+                    <!-- Puntos y experiencia -->
+                    <div class="row mb-4">
+                        <div class="col-6">
+                            <div class="alert alert-success">
+                                <h5>+{{ puntos }} puntos</h5>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="alert alert-info">
+                                <h5>+{{ experiencia }} XP</h5>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Subida de nivel -->
+                    {% if subio_nivel %}
+                    <div class="alert alert-warning mb-4">
+                        <i class="bi bi-arrow-up-circle-fill"></i>
+                        ¡Subiste al nivel {{ nivel }}!
+                    </div>
+                    {% endif %}
+                    
+                    <!-- Nuevos logros -->
+                    {% if nuevos_logros %}
+                    <div class="alert alert-success mb-4">
+                        <h5><i class="bi bi-trophy-fill"></i> Nuevos logros:</h5>
+                        <ul class="list-unstyled">
+                            {% for logro in nuevos_logros %}
+                            <li>
+                                <i class="bi {{ logro.icono }}"></i> {{ logro.nombre }}
+                            </li>
+                            {% endfor %}
+                        </ul>
+                    </div>
+                    {% endif %}
+                    
+                    <!-- Mensaje motivacional -->
+                    <div class="mb-4">
+                        {% if porcentaje == 100 %}
+                            <p class="text-success"><i class="bi bi-trophy-fill"></i> ¡Perfecto! Eres un maestro.</p>
+                        {% elif porcentaje >= 70 %}
+                            <p class="text-primary">¡Muy bien! Sigue así.</p>
+                        {% elif porcentaje >= 50 %}
+                            <p class="text-warning">Vas por buen camino. ¡Sigue practicando!</p>
+                        {% else %}
+                            <p class="text-danger">Necesitas más práctica. ¡No te rindas!</p>
+                        {% endif %}
+                    </div>
+                    
+                    <!-- Botones de acción -->
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('practicar.iniciar') }}" class="btn btn-primary btn-lg">
+                            <i class="bi bi-arrow-repeat"></i> Practicar de Nuevo
+                        </a>
+                        <a href="{{ url_for('main.dashboard') }}" class="btn btn-outline-secondary">
+                            <i class="bi bi-grid"></i> Ir al Dashboard
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Estadísticas adicionales -->
+                <div class="card-footer text-muted">
+                    <div class="row">
+                        <div class="col-6">
+                            <small>Racha actual: {{ current_user.racha_actual }} días</small>
+                        </div>
+                        <div class="col-6">
+                            <small>Total puntos: {{ current_user.puntos }}</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Confeti si es 100% -->
+{% if porcentaje == 100 %}
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1"></script>
+<script>
+    confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 }
+    });
+    
+    // Más confeti si es perfecto
+    setTimeout(function() {
+        confetti({
+            particleCount: 50,
+            spread: 100,
+            origin: { y: 0.6 }
+        });
+    }, 500);
+</script>
+{% endif %}
+{% endblock %}

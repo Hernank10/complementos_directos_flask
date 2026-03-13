@@ -1,0 +1,230 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard - {{ current_user.username }}{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Encabezado del perfil -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card bg-primary text-white">
+                <div class="card-body">
+                    <div class="row align-items-center">
+                        <div class="col-md-2 text-center">
+                            <img src="https://ui-avatars.com/api/?name={{ current_user.username }}&background=fff&color=007bff&size=128" 
+                                 class="rounded-circle img-fluid border border-3 border-white" alt="Avatar">
+                        </div>
+                        <div class="col-md-6">
+                            <h2>{{ current_user.username }}</h2>
+                            <p class="mb-1"><i class="bi bi-calendar"></i> Miembro desde: {{ current_user.created_at.strftime('%d/%m/%Y') }}</p>
+                            <p class="mb-1"><i class="bi bi-lightning"></i> Nivel {{ current_user.nivel }}</p>
+                            <div class="progress bg-white bg-opacity-25" style="height: 10px;">
+                                <div class="progress-bar bg-warning" style="width: {{ current_user.progreso_nivel }}%"></div>
+                            </div>
+                            <small>{{ current_user.experiencia % 100 }}/100 XP para siguiente nivel</small>
+                        </div>
+                        <div class="col-md-4 text-center">
+                            <div class="row">
+                                <div class="col-4">
+                                    <h3>{{ current_user.racha_actual }}</h3>
+                                    <small>Racha actual</small>
+                                </div>
+                                <div class="col-4">
+                                    <h3>{{ current_user.puntos }}</h3>
+                                    <small>Puntos</small>
+                                </div>
+                                <div class="col-4">
+                                    <h3>{{ current_user.estrellas }}</h3>
+                                    <small>Estrellas</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Estadísticas principales -->
+    <div class="row mb-4">
+        <div class="col-md-3">
+            <div class="card text-center bg-success text-white">
+                <div class="card-body">
+                    <h2>{{ ejercicios_completados }}/100</h2>
+                    <p>Ejercicios completados</p>
+                    <div class="progress bg-white bg-opacity-25">
+                        <div class="progress-bar bg-white" style="width: {{ ejercicios_completados }}%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center bg-info text-white">
+                <div class="card-body">
+                    <h2>{{ "%.1f"|format(current_user.porcentaje_aciertos) }}%</h2>
+                    <p>Porcentaje de aciertos</p>
+                    <div class="progress bg-white bg-opacity-25">
+                        <div class="progress-bar bg-white" style="width: {{ current_user.porcentaje_aciertos }}%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center bg-warning text-dark">
+                <div class="card-body">
+                    <h2>{{ necesita_repaso }}</h2>
+                    <p>Ejercicios para repasar</p>
+                    <a href="{{ url_for('practicar.iniciar') }}" class="btn btn-dark btn-sm">Repasar ahora</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card text-center bg-danger text-white">
+                <div class="card-body">
+                    <h2>{{ current_user.mejor_racha }}</h2>
+                    <p>Mejor racha (días)</p>
+                    <i class="bi bi-fire display-4"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Medallas y logros -->
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0"><i class="bi bi-trophy"></i> Mis Medallas</h5>
+                </div>
+                <div class="card-body">
+                    <div class="row text-center">
+                        <div class="col-3">
+                            <i class="bi bi-trophy-fill text-warning display-4"></i>
+                            <h4>{{ current_user.medallas_oro }}</h4>
+                            <p>Oro</p>
+                        </div>
+                        <div class="col-3">
+                            <i class="bi bi-trophy-fill text-secondary display-4"></i>
+                            <h4>{{ current_user.medallas_plata }}</h4>
+                            <p>Plata</p>
+                        </div>
+                        <div class="col-3">
+                            <i class="bi bi-trophy-fill medal-bronze display-4"></i>
+                            <h4>{{ current_user.medallas_bronce }}</h4>
+                            <p>Bronce</p>
+                        </div>
+                        <div class="col-3">
+                            <i class="bi bi-gem text-info display-4"></i>
+                            <h4>{{ current_user.medallas_platino }}</h4>
+                            <p>Platino</p>
+                        </div>
+                    </div>
+                    <div class="text-center mt-3">
+                        <a href="{{ url_for('main.logros') }}" class="btn btn-primary">Ver todos los logros</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header bg-success text-white">
+                    <h5 class="mb-0"><i class="bi bi-bar-chart"></i> Progreso por categoría</h5>
+                </div>
+                <div class="card-body">
+                    {% for categoria, stats in ejercicios_por_categoria.items() %}
+                    <div class="mb-3">
+                        <div class="d-flex justify-content-between">
+                            <span>{{ categoria }}</span>
+                            <span>{{ stats.completados }}/{{ stats.total }}</span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-success" style="width: {{ (stats.completados / stats.total * 100) if stats.total > 0 else 0 }}%"></div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sesiones recientes y acciones rápidas -->
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-info text-white">
+                    <h5 class="mb-0"><i class="bi bi-clock-history"></i> Sesiones Recientes</h5>
+                </div>
+                <div class="card-body">
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Fecha</th>
+                                    <th>Ejercicios</th>
+                                    <th>Aciertos</th>
+                                    <th>Puntos</th>
+                                    <th>Estrellas</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {% for sesion in sesiones_recientes %}
+                                <tr>
+                                    <td>{{ sesion.fecha.strftime('%d/%m/%Y %H:%M') }}</td>
+                                    <td>{{ sesion.ejercicios_completados }}</td>
+                                    <td>
+                                        {{ sesion.aciertos }} ({{ "%.0f"|format(sesion.porcentaje_aciertos) }}%)
+                                    </td>
+                                    <td>+{{ sesion.puntos_obtenidos }}</td>
+                                    <td>
+                                        {% for i in range(sesion.estrellas_obtenidas) %}
+                                            <i class="bi bi-star-fill text-warning"></i>
+                                        {% endfor %}
+                                    </td>
+                                </tr>
+                                {% else %}
+                                <tr>
+                                    <td colspan="5" class="text-center">No hay sesiones registradas</td>
+                                </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-header bg-warning text-dark">
+                    <h5 class="mb-0"><i class="bi bi-lightning"></i> Acciones Rápidas</h5>
+                </div>
+                <div class="card-body">
+                    <div class="d-grid gap-2">
+                        <a href="{{ url_for('practicar.iniciar') }}" class="btn btn-primary btn-lg">
+                            <i class="bi bi-play-circle"></i> Practicar ahora
+                        </a>
+                        {% if necesita_repaso > 0 %}
+                        <a href="{{ url_for('practicar.iniciar') }}" class="btn btn-warning">
+                            <i class="bi bi-arrow-repeat"></i> Repasar {{ necesita_repaso }} ejercicios
+                        </a>
+                        {% endif %}
+                        <a href="{{ url_for('main.estadisticas') }}" class="btn btn-info">
+                            <i class="bi bi-bar-chart"></i> Ver estadísticas completas
+                        </a>
+                        <a href="{{ url_for('main.logros') }}" class="btn btn-success">
+                            <i class="bi bi-trophy"></i> Ver logros
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.medal-bronze {
+    color: #cd7f32;
+}
+</style>
+{% endblock %}

@@ -1,0 +1,1004 @@
+{
+  "ejercicios": [
+    {
+      "id": 1,
+      "oracion": "El niño comió [un helado grande] en el parque.",
+      "cd_correcto": "un helado grande",
+      "opciones_incorrectas": ["en el parque", "El niño", "comió"],
+      "explicacion": "El CD responde a la pregunta ¿Qué comió? → un helado grande",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Pregunta: ¿Qué comió el niño?"
+    },
+    {
+      "id": 2,
+      "oracion": "María escribió [una carta emocionante] para su abuela.",
+      "cd_correcto": "una carta emocionante",
+      "opciones_incorrectas": ["para su abuela", "María", "escribió"],
+      "explicacion": "¿Qué escribió María? → una carta emocionante",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Busca qué fue escrito"
+    },
+    {
+      "id": 3,
+      "oracion": "Los estudiantes leyeron [el libro recomendado] en clase.",
+      "cd_correcto": "el libro recomendado",
+      "opciones_incorrectas": ["en clase", "Los estudiantes", "leyeron"],
+      "explicacion": "¿Qué leyeron? → el libro recomendado",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Objeto de la lectura"
+    },
+    {
+      "id": 4,
+      "oracion": "El chef preparó [un plato exquisito] con ingredientes frescos.",
+      "cd_correcto": "un plato exquisito",
+      "opciones_incorrectas": ["con ingredientes frescos", "El chef", "preparó"],
+      "explicacion": "¿Qué preparó? → un plato exquisito",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Resultado de la preparación"
+    },
+    {
+      "id": 5,
+      "oracion": "La tormenta destruyó [varios árboles centenarios] del parque.",
+      "cd_correcto": "varios árboles centenarios",
+      "opciones_incorrectas": ["del parque", "La tormenta", "destruyó"],
+      "explicacion": "¿Qué destruyó? → varios árboles centenarios",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Lo afectado por la tormenta"
+    },
+    {
+      "id": 6,
+      "oracion": "El pintor creó [una obra maestra] durante su juventud.",
+      "cd_correcto": "una obra maestra",
+      "opciones_incorrectas": ["durante su juventud", "El pintor", "creó"],
+      "explicacion": "¿Qué creó? → una obra maestra",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Creación artística"
+    },
+    {
+      "id": 7,
+      "oracion": "Los niños encontraron [un tesoro antiguo] en el jardín.",
+      "cd_correcto": "un tesoro antiguo",
+      "opciones_incorrectas": ["en el jardín", "Los niños", "encontraron"],
+      "explicacion": "¿Qué encontraron? → un tesoro antiguo",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Objeto del descubrimiento"
+    },
+    {
+      "id": 8,
+      "oracion": "El músico compuso [una sinfonía memorable] para la orquesta.",
+      "cd_correcto": "una sinfonía memorable",
+      "opciones_incorrectas": ["para la orquesta", "El músico", "compuso"],
+      "explicacion": "¿Qué compuso? → una sinfonía memorable",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Composición musical"
+    },
+    {
+      "id": 9,
+      "oracion": "La abuela tejió [una bufanda de lana] para el invierno.",
+      "cd_correcto": "una bufanda de lana",
+      "opciones_incorrectas": ["para el invierno", "La abuela", "tejió"],
+      "explicacion": "¿Qué tejió? → una bufanda de lana",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Prenda tejida"
+    },
+    {
+      "id": 10,
+      "oracion": "El científico descubrió [una nueva fórmula] en el laboratorio.",
+      "cd_correcto": "una nueva fórmula",
+      "opciones_incorrectas": ["en el laboratorio", "El científico", "descubrió"],
+      "explicacion": "¿Qué descubrió? → una nueva fórmula",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Hallazgo científico"
+    },
+    {
+      "id": 11,
+      "oracion": "Los albañiles construyeron [un edificio moderno] en el centro.",
+      "cd_correcto": "un edificio moderno",
+      "opciones_incorrectas": ["en el centro", "Los albañiles", "construyeron"],
+      "explicacion": "¿Qué construyeron? → un edificio moderno",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Estructura construida"
+    },
+    {
+      "id": 12,
+      "oracion": "La escritora publicó [una novela bestseller] el año pasado.",
+      "cd_correcto": "una novela bestseller",
+      "opciones_incorrectas": ["el año pasado", "La escritora", "publicó"],
+      "explicacion": "¿Qué publicó? → una novela bestseller",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Obra literaria"
+    },
+    {
+      "id": 13,
+      "oracion": "El jardinero plantó [rosas rojas] en el jardín botánico.",
+      "cd_correcto": "rosas rojas",
+      "opciones_incorrectas": ["en el jardín", "El jardinero", "plantó"],
+      "explicacion": "¿Qué plantó? → rosas rojas",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Flores plantadas"
+    },
+    {
+      "id": 14,
+      "oracion": "Los músicos interpretaron [una canción romántica] en el concierto.",
+      "cd_correcto": "una canción romántica",
+      "opciones_incorrectas": ["en el concierto", "Los músicos", "interpretaron"],
+      "explicacion": "¿Qué interpretaron? → una canción romántica",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Pieza musical"
+    },
+    {
+      "id": 15,
+      "oracion": "La empresa lanzó [un producto innovador] al mercado.",
+      "cd_correcto": "un producto innovador",
+      "opciones_incorrectas": ["al mercado", "La empresa", "lanzó"],
+      "explicacion": "¿Qué lanzó? → un producto innovador",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Nuevo artículo"
+    },
+    {
+      "id": 16,
+      "oracion": "El fotógrafo capturó [imágenes espectaculares] del atardecer.",
+      "cd_correcto": "imágenes espectaculares",
+      "opciones_incorrectas": ["del atardecer", "El fotógrafo", "capturó"],
+      "explicacion": "¿Qué capturó? → imágenes espectaculares",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Fotos tomadas"
+    },
+    {
+      "id": 17,
+      "oracion": "Los estudiantes aprobaron [el examen final] con éxito.",
+      "cd_correcto": "el examen final",
+      "opciones_incorrectas": ["con éxito", "Los estudiantes", "aprobaron"],
+      "explicacion": "¿Qué aprobaron? → el examen final",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Prueba superada"
+    },
+    {
+      "id": 18,
+      "oracion": "El actor recibió [un premio internacional] en la gala.",
+      "cd_correcto": "un premio internacional",
+      "opciones_incorrectas": ["en la gala", "El actor", "recibió"],
+      "explicacion": "¿Qué recibió? → un premio internacional",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Galardón obtenido"
+    },
+    {
+      "id": 19,
+      "oracion": "La compañía desarrolló [un software revolucionario] para empresas.",
+      "cd_correcto": "un software revolucionario",
+      "opciones_incorrectas": ["para empresas", "La compañía", "desarrolló"],
+      "explicacion": "¿Qué desarrolló? → un software revolucionario",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Programa creado"
+    },
+    {
+      "id": 20,
+      "oracion": "Los arqueólogos descubrieron [una tumba milenaria] en Egipto.",
+      "cd_correcto": "una tumba milenaria",
+      "opciones_incorrectas": ["en Egipto", "Los arqueólogos", "descubrieron"],
+      "explicacion": "¿Qué descubrieron? → una tumba milenaria",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Hallazgo arqueológico"
+    },
+    {
+      "id": 21,
+      "oracion": "El escultor talló [una figura de mármol] con gran destreza.",
+      "cd_correcto": "una figura de mármol",
+      "opciones_incorrectas": ["con gran destreza", "El escultor", "talló"],
+      "explicacion": "¿Qué talló? → una figura de mármol",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Escultura creada"
+    },
+    {
+      "id": 22,
+      "oracion": "Los científicos probaron [una nueva vacuna] en pacientes voluntarios.",
+      "cd_correcto": "una nueva vacuna",
+      "opciones_incorrectas": ["en pacientes", "Los científicos", "probaron"],
+      "explicacion": "¿Qué probaron? → una nueva vacuna",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Medicamento experimental"
+    },
+    {
+      "id": 23,
+      "oracion": "El profesor explicó [la lección importante] a los alumnos.",
+      "cd_correcto": "la lección importante",
+      "opciones_incorrectas": ["a los alumnos", "El profesor", "explicó"],
+      "explicacion": "¿Qué explicó? → la lección importante",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Contenido de la clase"
+    },
+    {
+      "id": 24,
+      "oracion": "La cantante interpretó [una balada emocionante] en el teatro.",
+      "cd_correcto": "una balada emocionante",
+      "opciones_incorrectas": ["en el teatro", "La cantante", "interpretó"],
+      "explicacion": "¿Qué interpretó? → una balada emocionante",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Canción cantada"
+    },
+    {
+      "id": 25,
+      "oracion": "El equipo ganó [el campeonato nacional] tras un partido difícil.",
+      "cd_correcto": "el campeonato nacional",
+      "opciones_incorrectas": ["tras un partido", "El equipo", "ganó"],
+      "explicacion": "¿Qué ganó? → el campeonato nacional",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Torneo obtenido"
+    },
+    {
+      "id": 26,
+      "oracion": "La bailarina ejecutó [una coreografía compleja] con gracia.",
+      "cd_correcto": "una coreografía compleja",
+      "opciones_incorrectas": ["con gracia", "La bailarina", "ejecutó"],
+      "explicacion": "¿Qué ejecutó? → una coreografía compleja",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Danza realizada"
+    },
+    {
+      "id": 27,
+      "oracion": "El director filmó [una película documental] en la selva.",
+      "cd_correcto": "una película documental",
+      "opciones_incorrectas": ["en la selva", "El director", "filmó"],
+      "explicacion": "¿Qué filmó? → una película documental",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Producción cinematográfica"
+    },
+    {
+      "id": 28,
+      "oracion": "Los médicos realizaron [una cirugía compleja] con éxito.",
+      "cd_correcto": "una cirugía compleja",
+      "opciones_incorrectas": ["con éxito", "Los médicos", "realizaron"],
+      "explicacion": "¿Qué realizaron? → una cirugía compleja",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Procedimiento quirúrgico"
+    },
+    {
+      "id": 29,
+      "oracion": "El poeta escribió [un soneto romántico] para su amada.",
+      "cd_correcto": "un soneto romántico",
+      "opciones_incorrectas": ["para su amada", "El poeta", "escribió"],
+      "explicacion": "¿Qué escribió? → un soneto romántico",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Poema compuesto"
+    },
+    {
+      "id": 30,
+      "oracion": "La organización construyó [un hospital infantil] en la ciudad.",
+      "cd_correcto": "un hospital infantil",
+      "opciones_incorrectas": ["en la ciudad", "La organización", "construyó"],
+      "explicacion": "¿Qué construyó? → un hospital infantil",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Edificio sanitario"
+    },
+    {
+      "id": 31,
+      "oracion": "Los alumnos resolvieron [el problema matemático] rápidamente.",
+      "cd_correcto": "el problema matemático",
+      "opciones_incorrectas": ["rápidamente", "Los alumnos", "resolvieron"],
+      "explicacion": "¿Qué resolvieron? → el problema matemático",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Ejercicio resuelto"
+    },
+    {
+      "id": 32,
+      "oracion": "El chef degustó [el plato especial] antes de servirlo.",
+      "cd_correcto": "el plato especial",
+      "opciones_incorrectas": ["antes de servirlo", "El chef", "degustó"],
+      "explicacion": "¿Qué degustó? → el plato especial",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Comida probada"
+    },
+    {
+      "id": 33,
+      "oracion": "La empresa desarrolló [una aplicación móvil] para sus clientes.",
+      "cd_correcto": "una aplicación móvil",
+      "opciones_incorrectas": ["para sus clientes", "La empresa", "desarrolló"],
+      "explicacion": "¿Qué desarrolló? → una aplicación móvil",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Software creado"
+    },
+    {
+      "id": 34,
+      "oracion": "El artista expuso [sus obras abstractas] en la galería.",
+      "cd_correcto": "sus obras abstractas",
+      "opciones_incorrectas": ["en la galería", "El artista", "expuso"],
+      "explicacion": "¿Qué expuso? → sus obras abstractas",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Creaciones artísticas"
+    },
+    {
+      "id": 35,
+      "oracion": "Los bomberos rescataron [al gato atrapado] del árbol.",
+      "cd_correcto": "al gato atrapado",
+      "opciones_incorrectas": ["del árbol", "Los bomberos", "rescataron"],
+      "explicacion": "¿A quién rescataron? → al gato atrapado",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Animal salvado"
+    },
+    {
+      "id": 36,
+      "oracion": "La escritora ganó [el premio Nobel] de literatura.",
+      "cd_correcto": "el premio Nobel",
+      "opciones_incorrectas": ["de literatura", "La escritora", "ganó"],
+      "explicacion": "¿Qué ganó? → el premio Nobel",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Galardón literario"
+    },
+    {
+      "id": 37,
+      "oracion": "El músico compuso [la banda sonora] de la película.",
+      "cd_correcto": "la banda sonora",
+      "opciones_incorrectas": ["de la película", "El músico", "compuso"],
+      "explicacion": "¿Qué compuso? → la banda sonora",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Música para cine"
+    },
+    {
+      "id": 38,
+      "oracion": "Los científicos investigaron [el fenómeno natural] durante años.",
+      "cd_correcto": "el fenómeno natural",
+      "opciones_incorrectas": ["durante años", "Los científicos", "investigaron"],
+      "explicacion": "¿Qué investigaron? → el fenómeno natural",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Objeto de estudio"
+    },
+    {
+      "id": 39,
+      "oracion": "La cantante grabó [un disco de platino] en Miami.",
+      "cd_correcto": "un disco de platino",
+      "opciones_incorrectas": ["en Miami", "La cantante", "grabó"],
+      "explicacion": "¿Qué grabó? → un disco de platino",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Álbum musical"
+    },
+    {
+      "id": 40,
+      "oracion": "El arquitecto diseñó [un rascacielos innovador] para la ciudad.",
+      "cd_correcto": "un rascacielos innovador",
+      "opciones_incorrectas": ["para la ciudad", "El arquitecto", "diseñó"],
+      "explicacion": "¿Qué diseñó? → un rascacielos innovador",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Edificio proyectado"
+    },
+    {
+      "id": 41,
+      "oracion": "Los estudiantes organizaron [un evento benéfico] en la escuela.",
+      "cd_correcto": "un evento benéfico",
+      "opciones_incorrectas": ["en la escuela", "Los estudiantes", "organizaron"],
+      "explicacion": "¿Qué organizaron? → un evento benéfico",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Actividad planificada"
+    },
+    {
+      "id": 42,
+      "oracion": "El periodista escribió [un artículo polémico] en el diario.",
+      "cd_correcto": "un artículo polémico",
+      "opciones_incorrectas": ["en el diario", "El periodista", "escribió"],
+      "explicacion": "¿Qué escribió? → un artículo polémico",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Texto publicado"
+    },
+    {
+      "id": 43,
+      "oracion": "La chef preparó [una cena gourmet] para los invitados.",
+      "cd_correcto": "una cena gourmet",
+      "opciones_incorrectas": ["para los invitados", "La chef", "preparó"],
+      "explicacion": "¿Qué preparó? → una cena gourmet",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Comida elaborada"
+    },
+    {
+      "id": 44,
+      "oracion": "Los alpinistas escalaron [la montaña más alta] del mundo.",
+      "cd_correcto": "la montaña más alta",
+      "opciones_incorrectas": ["del mundo", "Los alpinistas", "escalaron"],
+      "explicacion": "¿Qué escalaron? → la montaña más alta",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Cima ascendida"
+    },
+    {
+      "id": 45,
+      "oracion": "El inventor creó [un dispositivo revolucionario] para la medicina.",
+      "cd_correcto": "un dispositivo revolucionario",
+      "opciones_incorrectas": ["para la medicina", "El inventor", "creó"],
+      "explicacion": "¿Qué creó? → un dispositivo revolucionario",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Aparato innovador"
+    },
+    {
+      "id": 46,
+      "oracion": "La bailarina interpretó [el papel principal] en el ballet.",
+      "cd_correcto": "el papel principal",
+      "opciones_incorrectas": ["en el ballet", "La bailarina", "interpretó"],
+      "explicacion": "¿Qué interpretó? → el papel principal",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Rol artístico"
+    },
+    {
+      "id": 47,
+      "oracion": "Los niños pintaron [un mural colorido] en la pared de la escuela.",
+      "cd_correcto": "un mural colorido",
+      "opciones_incorrectas": ["en la pared", "Los niños", "pintaron"],
+      "explicacion": "¿Qué pintaron? → un mural colorido",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Obra pictórica"
+    },
+    {
+      "id": 48,
+      "oracion": "El científico publicó [sus investigaciones] en una revista especializada.",
+      "cd_correcto": "sus investigaciones",
+      "opciones_incorrectas": ["en una revista", "El científico", "publicó"],
+      "explicacion": "¿Qué publicó? → sus investigaciones",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Estudios divulgados"
+    },
+    {
+      "id": 49,
+      "oracion": "La compañía lanzó [una campaña publicitaria] a nivel nacional.",
+      "cd_correcto": "una campaña publicitaria",
+      "opciones_incorrectas": ["a nivel nacional", "La compañía", "lanzó"],
+      "explicacion": "¿Qué lanzó? → una campaña publicitaria",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Estrategia de marketing"
+    },
+    {
+      "id": 50,
+      "oracion": "El entrenador diseñó [una estrategia ganadora] para el partido.",
+      "cd_correcto": "una estrategia ganadora",
+      "opciones_incorrectas": ["para el partido", "El entrenador", "diseñó"],
+      "explicacion": "¿Qué diseñó? → una estrategia ganadora",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Plan deportivo"
+    },
+    {
+      "id": 51,
+      "oracion": "La cantante interpretó [el himno nacional] en la ceremonia.",
+      "cd_correcto": "el himno nacional",
+      "opciones_incorrectas": ["en la ceremonia", "La cantante", "interpretó"],
+      "explicacion": "¿Qué interpretó? → el himno nacional",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Canción patriótica"
+    },
+    {
+      "id": 52,
+      "oracion": "Los arqueólogos encontraron [restos fósiles] en la excavación.",
+      "cd_correcto": "restos fósiles",
+      "opciones_incorrectas": ["en la excavación", "Los arqueólogos", "encontraron"],
+      "explicacion": "¿Qué encontraron? → restos fósiles",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Hallazgos paleontológicos"
+    },
+    {
+      "id": 53,
+      "oracion": "El escritor adaptó [la novela clásica] al cine moderno.",
+      "cd_correcto": "la novela clásica",
+      "opciones_incorrectas": ["al cine moderno", "El escritor", "adaptó"],
+      "explicacion": "¿Qué adaptó? → la novela clásica",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Obra literaria"
+    },
+    {
+      "id": 54,
+      "oracion": "La empresa creó [cientos de empleos] en la región.",
+      "cd_correcto": "cientos de empleos",
+      "opciones_incorrectas": ["en la región", "La empresa", "creó"],
+      "explicacion": "¿Qué creó? → cientos de empleos",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Puestos de trabajo"
+    },
+    {
+      "id": 55,
+      "oracion": "Los músicos compusieron [la sinfonía número 5] en Viena.",
+      "cd_correcto": "la sinfonía número 5",
+      "opciones_incorrectas": ["en Viena", "Los músicos", "compusieron"],
+      "explicacion": "¿Qué compusieron? → la sinfonía número 5",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Obra musical"
+    },
+    {
+      "id": 56,
+      "oracion": "El chef creó [una nueva receta] para el restaurante.",
+      "cd_correcto": "una nueva receta",
+      "opciones_incorrectas": ["para el restaurante", "El chef", "creó"],
+      "explicacion": "¿Qué creó? → una nueva receta",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Preparación culinaria"
+    },
+    {
+      "id": 57,
+      "oracion": "La universidad construyó [un nuevo campus] en las afueras.",
+      "cd_correcto": "un nuevo campus",
+      "opciones_incorrectas": ["en las afueras", "La universidad", "construyó"],
+      "explicacion": "¿Qué construyó? → un nuevo campus",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Edificio universitario"
+    },
+    {
+      "id": 58,
+      "oracion": "El director produjo [una obra teatral] innovadora.",
+      "cd_correcto": "una obra teatral",
+      "opciones_incorrectas": ["innovadora", "El director", "produjo"],
+      "explicacion": "¿Qué produjo? → una obra teatral",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Montaje escénico"
+    },
+    {
+      "id": 59,
+      "oracion": "Los científicos desarrollaron [una cura efectiva] contra la enfermedad.",
+      "cd_correcto": "una cura efectiva",
+      "opciones_incorrectas": ["contra la enfermedad", "Los científicos", "desarrollaron"],
+      "explicacion": "¿Qué desarrollaron? → una cura efectiva",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Tratamiento médico"
+    },
+    {
+      "id": 60,
+      "oracion": "La pintora retrató [a su familia] en un cuadro al óleo.",
+      "cd_correcto": "a su familia",
+      "opciones_incorrectas": ["en un cuadro", "La pintora", "retrató"],
+      "explicacion": "¿A quién retrató? → a su familia",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Personas pintadas"
+    },
+    {
+      "id": 61,
+      "oracion": "Los estudiantes completaron [el proyecto final] a tiempo.",
+      "cd_correcto": "el proyecto final",
+      "opciones_incorrectas": ["a tiempo", "Los estudiantes", "completaron"],
+      "explicacion": "¿Qué completaron? → el proyecto final",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Trabajo académico"
+    },
+    {
+      "id": 62,
+      "oracion": "El escultor creó [una estatua ecuestre] para la plaza.",
+      "cd_correcto": "una estatua ecuestre",
+      "opciones_incorrectas": ["para la plaza", "El escultor", "creó"],
+      "explicacion": "¿Qué creó? → una estatua ecuestre",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Obra escultórica"
+    },
+    {
+      "id": 63,
+      "oracion": "La organización financió [investigaciones científicas] durante años.",
+      "cd_correcto": "investigaciones científicas",
+      "opciones_incorrectas": ["durante años", "La organización", "financió"],
+      "explicacion": "¿Qué financió? → investigaciones científicas",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Estudios subvencionados"
+    },
+    {
+      "id": 64,
+      "oracion": "El arquitecto restauró [el edificio histórico] del centro.",
+      "cd_correcto": "el edificio histórico",
+      "opciones_incorrectas": ["del centro", "El arquitecto", "restauró"],
+      "explicacion": "¿Qué restauró? → el edificio histórico",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Construcción rehabilitada"
+    },
+    {
+      "id": 65,
+      "oracion": "Los actores ensayaron [la obra de teatro] durante meses.",
+      "cd_correcto": "la obra de teatro",
+      "opciones_incorrectas": ["durante meses", "Los actores", "ensayaron"],
+      "explicacion": "¿Qué ensayaron? → la obra de teatro",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Pieza teatral"
+    },
+    {
+      "id": 66,
+      "oracion": "El equipo científico analizó [las muestras recogidas] en Marte.",
+      "cd_correcto": "las muestras recogidas",
+      "opciones_incorrectas": ["en Marte", "El equipo", "analizó"],
+      "explicacion": "¿Qué analizó? → las muestras recogidas",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Material estudiado"
+    },
+    {
+      "id": 67,
+      "oracion": "La cantautora grabó [su primer álbum] en solitario.",
+      "cd_correcto": "su primer álbum",
+      "opciones_incorrectas": ["en solitario", "La cantautora", "grabó"],
+      "explicacion": "¿Qué grabó? → su primer álbum",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Disco musical"
+    },
+    {
+      "id": 68,
+      "oracion": "Los voluntarios construyeron [casas prefabricadas] para damnificados.",
+      "cd_correcto": "casas prefabricadas",
+      "opciones_incorrectas": ["para damnificados", "Los voluntarios", "construyeron"],
+      "explicacion": "¿Qué construyeron? → casas prefabricadas",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Viviendas levantadas"
+    },
+    {
+      "id": 69,
+      "oracion": "El poeta recitó [sus versos más famosos] en el auditorio.",
+      "cd_correcto": "sus versos más famosos",
+      "opciones_incorrectas": ["en el auditorio", "El poeta", "recitó"],
+      "explicacion": "¿Qué recitó? → sus versos más famosos",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Poemas declamados"
+    },
+    {
+      "id": 70,
+      "oracion": "La empresa patentó [un nuevo invento] tecnológico.",
+      "cd_correcto": "un nuevo invento",
+      "opciones_incorrectas": ["tecnológico", "La empresa", "patentó"],
+      "explicacion": "¿Qué patentó? → un nuevo invento",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Creación registrada"
+    },
+    {
+      "id": 71,
+      "oracion": "Los alumnos presentaron [sus trabajos de investigación] en la feria.",
+      "cd_correcto": "sus trabajos de investigación",
+      "opciones_incorrectas": ["en la feria", "Los alumnos", "presentaron"],
+      "explicacion": "¿Qué presentaron? → sus trabajos de investigación",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Proyectos expuestos"
+    },
+    {
+      "id": 72,
+      "oracion": "El director de orquesta dirigió [la Novena Sinfonía] de Beethoven.",
+      "cd_correcto": "la Novena Sinfonía",
+      "opciones_incorrectas": ["de Beethoven", "El director", "dirigió"],
+      "explicacion": "¿Qué dirigió? → la Novena Sinfonía",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Obra orquestal"
+    },
+    {
+      "id": 73,
+      "oracion": "La diseñadora creó [una colección de moda] para la pasarela.",
+      "cd_correcto": "una colección de moda",
+      "opciones_incorrectas": ["para la pasarela", "La diseñadora", "creó"],
+      "explicacion": "¿Qué creó? → una colección de moda",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Diseños textiles"
+    },
+    {
+      "id": 74,
+      "oracion": "Los exploradores descubrieron [una civilización perdida] en la selva.",
+      "cd_correcto": "una civilización perdida",
+      "opciones_incorrectas": ["en la selva", "Los exploradores", "descubrieron"],
+      "explicacion": "¿Qué descubrieron? → una civilización perdida",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Hallazgo arqueológico"
+    },
+    {
+      "id": 75,
+      "oracion": "El químico sintetizó [un nuevo compuesto] en el laboratorio.",
+      "cd_correcto": "un nuevo compuesto",
+      "opciones_incorrectas": ["en el laboratorio", "El químico", "sintetizó"],
+      "explicacion": "¿Qué sintetizó? → un nuevo compuesto",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Sustancia química"
+    },
+    {
+      "id": 76,
+      "oracion": "La compañía lanzó [una nueva línea de productos] al mercado.",
+      "cd_correcto": "una nueva línea de productos",
+      "opciones_incorrectas": ["al mercado", "La compañía", "lanzó"],
+      "explicacion": "¿Qué lanzó? → una nueva línea de productos",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Gama comercial"
+    },
+    {
+      "id": 77,
+      "oracion": "El artista esculpió [una figura abstracta] en metal.",
+      "cd_correcto": "una figura abstracta",
+      "opciones_incorrectas": ["en metal", "El artista", "esculpió"],
+      "explicacion": "¿Qué esculpió? → una figura abstracta",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Escultura metálica"
+    },
+    {
+      "id": 78,
+      "oracion": "Los biólogos estudiaron [el comportamiento animal] durante años.",
+      "cd_correcto": "el comportamiento animal",
+      "opciones_incorrectas": ["durante años", "Los biólogos", "estudiaron"],
+      "explicacion": "¿Qué estudiaron? → el comportamiento animal",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Conducta observada"
+    },
+    {
+      "id": 79,
+      "oracion": "El cineasta filmó [una escena memorable] en la playa.",
+      "cd_correcto": "una escena memorable",
+      "opciones_incorrectas": ["en la playa", "El cineasta", "filmó"],
+      "explicacion": "¿Qué filmó? → una escena memorable",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Secuencia grabada"
+    },
+    {
+      "id": 80,
+      "oracion": "La fundación otorgó [becas de estudio] a estudiantes destacados.",
+      "cd_correcto": "becas de estudio",
+      "opciones_incorrectas": ["a estudiantes", "La fundación", "otorgó"],
+      "explicacion": "¿Qué otorgó? → becas de estudio",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Ayudas educativas"
+    },
+    {
+      "id": 81,
+      "oracion": "Los ingenieros diseñaron [un puente colgante] sobre el río.",
+      "cd_correcto": "un puente colgante",
+      "opciones_incorrectas": ["sobre el río", "Los ingenieros", "diseñaron"],
+      "explicacion": "¿Qué diseñaron? → un puente colgante",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Infraestructura proyectada"
+    },
+    {
+      "id": 82,
+      "oracion": "La escritora publicó [su autobiografía] a los 80 años.",
+      "cd_correcto": "su autobiografía",
+      "opciones_incorrectas": ["a los 80 años", "La escritora", "publicó"],
+      "explicacion": "¿Qué publicó? → su autobiografía",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Memorias personales"
+    },
+    {
+      "id": 83,
+      "oracion": "El chef preparó [un menú degustación] para la ocasión especial.",
+      "cd_correcto": "un menú degustación",
+      "opciones_incorrectas": ["para la ocasión", "El chef", "preparó"],
+      "explicacion": "¿Qué preparó? → un menú degustación",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Selección culinaria"
+    },
+    {
+      "id": 84,
+      "oracion": "Los alumnos representaron [una obra de Shakespeare] en inglés.",
+      "cd_correcto": "una obra de Shakespeare",
+      "opciones_incorrectas": ["en inglés", "Los alumnos", "representaron"],
+      "explicacion": "¿Qué representaron? → una obra de Shakespeare",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Drama teatral"
+    },
+    {
+      "id": 85,
+      "oracion": "La organización recaudó [fondos para la investigación] del cáncer.",
+      "cd_correcto": "fondos para la investigación",
+      "opciones_incorrectas": ["del cáncer", "La organización", "recaudó"],
+      "explicacion": "¿Qué recaudó? → fondos para la investigación",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Dinero recolectado"
+    },
+    {
+      "id": 86,
+      "oracion": "El pintor restauró [un fresco renacentista] en la catedral.",
+      "cd_correcto": "un fresco renacentista",
+      "opciones_incorrectas": ["en la catedral", "El pintor", "restauró"],
+      "explicacion": "¿Qué restauró? → un fresco renacentista",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Pintura mural"
+    },
+    {
+      "id": 87,
+      "oracion": "La empresa implementó [un nuevo sistema informático] en todas sus sedes.",
+      "cd_correcto": "un nuevo sistema informático",
+      "opciones_incorrectas": ["en todas sus sedes", "La empresa", "implementó"],
+      "explicacion": "¿Qué implementó? → un nuevo sistema informático",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Tecnología instalada"
+    },
+    {
+      "id": 88,
+      "oracion": "Los arqueólogos dataron [los restos encontrados] en la Edad de Bronce.",
+      "cd_correcto": "los restos encontrados",
+      "opciones_incorrectas": ["en la Edad de Bronce", "Los arqueólogos", "dataron"],
+      "explicacion": "¿Qué dataron? → los restos encontrados",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Antigüedad calculada"
+    },
+    {
+      "id": 89,
+      "oracion": "La cantante versionó [un clásico de los 80] en su nuevo disco.",
+      "cd_correcto": "un clásico de los 80",
+      "opciones_incorrectas": ["en su nuevo disco", "La cantante", "versionó"],
+      "explicacion": "¿Qué versionó? → un clásico de los 80",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Canción reinterpretada"
+    },
+    {
+      "id": 90,
+      "oracion": "El arquitecto proyectó [un edificio sostenible] con materiales ecológicos.",
+      "cd_correcto": "un edificio sostenible",
+      "opciones_incorrectas": ["con materiales", "El arquitecto", "proyectó"],
+      "explicacion": "¿Qué proyectó? → un edificio sostenible",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Construcción ecológica"
+    },
+    {
+      "id": 91,
+      "oracion": "Los estudiantes debatieron [el tema propuesto] en clase.",
+      "cd_correcto": "el tema propuesto",
+      "opciones_incorrectas": ["en clase", "Los estudiantes", "debatieron"],
+      "explicacion": "¿Qué debatieron? → el tema propuesto",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Asunto discutido"
+    },
+    {
+      "id": 92,
+      "oracion": "El científico demostró [su teoría] con experimentos.",
+      "cd_correcto": "su teoría",
+      "opciones_incorrectas": ["con experimentos", "El científico", "demostró"],
+      "explicacion": "¿Qué demostró? → su teoría",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Hipótesis comprobada"
+    },
+    {
+      "id": 93,
+      "oracion": "La compañía adquirió [una empresa competidora] en el extranjero.",
+      "cd_correcto": "una empresa competidora",
+      "opciones_incorrectas": ["en el extranjero", "La compañía", "adquirió"],
+      "explicacion": "¿Qué adquirió? → una empresa competidora",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Negocio comprado"
+    },
+    {
+      "id": 94,
+      "oracion": "El director de cine adaptó [la novela] al lenguaje cinematográfico.",
+      "cd_correcto": "la novela",
+      "opciones_incorrectas": ["al lenguaje", "El director", "adaptó"],
+      "explicacion": "¿Qué adaptó? → la novela",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Obra literaria"
+    },
+    {
+      "id": 95,
+      "oracion": "Los biólogos descubrieron [una nueva especie] en la Amazonía.",
+      "cd_correcto": "una nueva especie",
+      "opciones_incorrectas": ["en la Amazonía", "Los biólogos", "descubrieron"],
+      "explicacion": "¿Qué descubrieron? → una nueva especie",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Ser vivo hallado"
+    },
+    {
+      "id": 96,
+      "oracion": "La chef presentó [su nuevo libro de recetas] en la feria.",
+      "cd_correcto": "su nuevo libro de recetas",
+      "opciones_incorrectas": ["en la feria", "La chef", "presentó"],
+      "explicacion": "¿Qué presentó? → su nuevo libro de recetas",
+      "dificultad": 1,
+      "categoria": "Básico",
+      "pista": "Publicación culinaria"
+    },
+    {
+      "id": 97,
+      "oracion": "El equipo investigador publicó [los resultados del estudio] en una revista científica.",
+      "cd_correcto": "los resultados del estudio",
+      "opciones_incorrectas": ["en una revista", "El equipo", "publicó"],
+      "explicacion": "¿Qué publicó? → los resultados del estudio",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Conclusiones divulgadas"
+    },
+    {
+      "id": 98,
+      "oracion": "La empresa desarrolló [un nuevo material] resistente al fuego.",
+      "cd_correcto": "un nuevo material",
+      "opciones_incorrectas": ["resistente al fuego", "La empresa", "desarrolló"],
+      "explicacion": "¿Qué desarrolló? → un nuevo material",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Sustancia innovadora"
+    },
+    {
+      "id": 99,
+      "oracion": "Los artistas crearon [una instalación interactiva] para el museo.",
+      "cd_correcto": "una instalación interactiva",
+      "opciones_incorrectas": ["para el museo", "Los artistas", "crearon"],
+      "explicacion": "¿Qué crearon? → una instalación interactiva",
+      "dificultad": 2,
+      "categoria": "Intermedio",
+      "pista": "Obra artística"
+    },
+    {
+      "id": 100,
+      "oracion": "El músico compuso [la banda sonora] de la película ganadora del Oscar.",
+      "cd_correcto": "la banda sonora",
+      "opciones_incorrectas": ["de la película", "El músico", "compuso"],
+      "explicacion": "¿Qué compuso? → la banda sonora",
+      "dificultad": 3,
+      "categoria": "Avanzado",
+      "pista": "Música cinematográfica"
+    }
+  ]
+}

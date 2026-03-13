@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container text-center">
+    <h1 class="mb-4">Práctica de Complementos Directos</h1>
+    <p class="lead mb-4">100 ejercicios para dominar los complementos directos</p>
+    
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-body">
+                    <h3>¿Cómo funciona?</h3>
+                    <ul class="text-start">
+                        <li>10 ejercicios por sesión</li>
+                        <li>Gana puntos por cada acierto</li>
+                        <li>Consigue hasta 3 estrellas por sesión</li>
+                        <li>Desbloquea logros y medallas</li>
+                    </ul>
+                    
+                    {% if current_user.is_authenticated %}
+                        <a href="{{ url_for('practicar.iniciar') }}" class="btn btn-primary btn-lg">
+                            Comenzar Práctica
+                        </a>
+                    {% else %}
+                        <p>Para practicar necesitas iniciar sesión</p>
+                        <a href="{{ url_for('auth.login') }}" class="btn btn-primary">Iniciar Sesión</a>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

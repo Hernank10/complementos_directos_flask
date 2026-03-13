@@ -1,0 +1,52 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-primary text-white">
+                    <div class="d-flex justify-content-between">
+                        <h4 class="mb-0">Ejercicio {{ num + 1 }}/{{ total }}</h4>
+                        <span class="badge bg-warning text-dark">Dificultad: {{ ejercicio.dificultad }}</span>
+                    </div>
+                </div>
+                
+                <div class="card-body">
+                    <div class="progress mb-4">
+                        <div class="progress-bar" style="width: {{ ((num + 1) / total * 100) }}%"></div>
+                    </div>
+                    
+                    <h3 class="text-center mb-4">{{ ejercicio.oracion }}</h3>
+                    
+                    <form method="POST" id="respuestaForm">
+                        <div class="row">
+                            {% for opcion in opciones %}
+                            <div class="col-md-6 mb-2">
+                                <button type="submit" name="respuesta" value="{{ opcion }}" 
+                                        class="btn btn-outline-primary w-100">
+                                    {{ opcion }}
+                                </button>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+let startTime = Date.now();
+
+document.getElementById('respuestaForm').addEventListener('submit', function(e) {
+    const tiempo = (Date.now() - startTime) / 1000;
+    const input = document.createElement('input');
+    input.type = 'hidden';
+    input.name = 'tiempo';
+    input.value = tiempo;
+    this.appendChild(input);
+});
+</script>
+{% endblock %}

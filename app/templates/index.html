@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container text-center">
+    <h1 class="display-4 mb-4">Bienvenido a Complementos Directos</h1>
+    <p class="lead mb-4">Aprende a identificar y usar correctamente los complementos directos en español</p>
+    
+    <div class="row mt-5">
+        <div class="col-md-4 mb-3">
+            <div class="card">
+                <div class="card-body">
+                    <i class="bi bi-book display-1"></i>
+                    <h3>Aprende</h3>
+                    <p>Teoría clara y ejemplos prácticos</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card">
+                <div class="card-body">
+                    <i class="bi bi-pencil-square display-1"></i>
+                    <h3>Practica</h3>
+                    <p>100 ejercicios interactivos</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card">
+                <div class="card-body">
+                    <i class="bi bi-trophy display-1"></i>
+                    <h3>Gana logros</h3>
+                    <p>Desbloquea medallas y sigue tu progreso</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="mt-5">
+        <a href="{{ url_for('auth.registro') }}" class="btn btn-primary btn-lg">Comenzar Ahora</a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}Nueva Colección{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="mb-4">Crear Nueva Colección</h1>
+    
+    <div class="row">
+        <div class="col-md-8">
+            <form method="POST">
+                <div class="mb-3">
+                    <label class="form-label">Nombre de la Colección</label>
+                    <input type="text" name="nombre" class="form-control" required>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Descripción</label>
+                    <textarea name="descripcion" class="form-control" rows="3"></textarea>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Seleccionar Flashcards</label>
+                    <div class="row">
+                        {% for fc in flashcards %}
+                        <div class="col-md-6 mb-2">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" name="flashcards" value="{{ fc.id }}" id="fc{{ fc.id }}">
+                                <label class="form-check-label" for="fc{{ fc.id }}">
+                                    {{ fc.titulo }} ({{ fc.categoria }})
+                                </label>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                
+                <button type="submit" class="btn btn-primary">Crear Colección</button>
+                <a href="{{ url_for('flashcard.colecciones') }}" class="btn btn-secondary">Cancelar</a>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

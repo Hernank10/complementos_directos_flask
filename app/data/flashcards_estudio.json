@@ -1,0 +1,454 @@
+{
+  "flashcards": [
+    {
+      "id": 1,
+      "titulo": "Definición de Complemento Directo",
+      "contenido": "El complemento directo (CD) es la palabra o grupo de palabras que recibe directamente la acción del verbo. Responde a las preguntas ¿Qué? o ¿A quién?",
+      "ejemplo": "Juan leyó [el libro] → CD: 'el libro'",
+      "categoria": "Conceptos Básicos",
+      "nivel": 1,
+      "imagen": null
+    },
+    {
+      "id": 2,
+      "titulo": "Identificación del CD con '¿Qué?'",
+      "contenido": "Para identificar el CD, preguntamos al verbo '¿Qué?' + verbo. La respuesta es el complemento directo.",
+      "ejemplo": "María escribió [una carta] → ¿Qué escribió? → 'una carta'",
+      "categoria": "Métodos de Identificación",
+      "nivel": 1,
+      "imagen": null
+    },
+    {
+      "id": 3,
+      "titulo": "Identificación del CD con '¿A quién?'",
+      "contenido": "Cuando el CD se refiere a una persona o ser animado, preguntamos '¿A quién?' + verbo.",
+      "ejemplo": "Visité [a mi abuela] → ¿A quién visité? → 'a mi abuela'",
+      "categoria": "Métodos de Identificación",
+      "nivel": 1,
+      "imagen": null
+    },
+    {
+      "id": 4,
+      "titulo": "Sustitución por pronombres: LO, LA",
+      "contenido": "El CD puede sustituirse por los pronombres LO (masculino singular) y LA (femenino singular).",
+      "ejemplo": "Compré [el libro] → LO compré\nCompré [la casa] → LA compré",
+      "categoria": "Pronombres de CD",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 5,
+      "titulo": "Sustitución por pronombres: LOS, LAS",
+      "contenido": "En plural, el CD se sustituye por LOS (masculino) y LAS (femenino).",
+      "ejemplo": "Compré [los libros] → LOS compré\nCompré [las casas] → LAS compré",
+      "categoria": "Pronombres de CD",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 6,
+      "titulo": "La 'a' personal",
+      "contenido": "Cuando el CD es una persona o ser animado específico, lleva la preposición 'a'.",
+      "ejemplo": "Vi [a María] en el parque.\nQuiero [a mis padres].",
+      "categoria": "Casos Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 7,
+      "titulo": "CD con nombres propios",
+      "contenido": "Los nombres propios de personas siempre llevan la preposición 'a' cuando son CD.",
+      "ejemplo": "Conocí [a Juan] ayer.\nLlamé [a Pedro] por teléfono.",
+      "categoria": "Casos Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 8,
+      "titulo": "CD con animales",
+      "contenido": "Con animales, la 'a' personal es opcional, aunque se recomienda cuando el animal tiene un nombre propio o hay personalización.",
+      "ejemplo": "Vi [un perro] en la calle.\nQuiero mucho [a mi gato].",
+      "categoria": "Casos Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 9,
+      "titulo": "CD vs. Sujeto",
+      "contenido": "El sujeto realiza la acción, el CD la recibe. Para diferenciarlos, podemos cambiar el número del verbo.",
+      "ejemplo": "[El niño] come [manzanas] → [Los niños] comen [manzanas]\nEl sujeto cambia, el CD permanece igual.",
+      "categoria": "Diferenciación",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 10,
+      "titulo": "CD vs. Complemento Indirecto",
+      "contenido": "El CI responde a '¿A quién?' o '¿Para quién?' y se sustituye por LE/LES.",
+      "ejemplo": "Di [un libro] [a Pedro] → CD: un libro, CI: a Pedro\nLO di (CD) / LE di (CI)",
+      "categoria": "Diferenciación",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 11,
+      "titulo": "Voz pasiva y CD",
+      "contenido": "En la transformación a voz pasiva, el CD se convierte en sujeto paciente.",
+      "ejemplo": "Activa: El niño [leyó el libro]\nPasiva: [El libro] fue leído por el niño",
+      "categoria": "Transformaciones",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 12,
+      "titulo": "CD con verbos de percepción",
+      "contenido": "Verbos como ver, oír, sentir pueden llevar CD con infinitivo o gerundio.",
+      "ejemplo": "Vi [a los niños jugar].\nOí [cantar a María].",
+      "categoria": "Estructuras Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 13,
+      "titulo": "CD con verbos de influencia",
+      "contenido": "Verbos como dejar, hacer, mandar pueden tener CD + infinitivo.",
+      "ejemplo": "Dejé [a los niños jugar].\nHice [preparar la cena].",
+      "categoria": "Estructuras Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 14,
+      "titulo": "Duplicación del CD",
+      "contenido": "A veces se duplica el CD con un pronombre para énfasis o claridad.",
+      "ejemplo": "[El libro] [LO] compré ayer.\n[A María] [LA] vi en el parque.",
+      "categoria": "Estructuras Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 15,
+      "titulo": "CD con verbos pronominales",
+      "contenido": "Algunos verbos pronominales pueden llevar CD.",
+      "ejemplo": "Se [comió toda la torta].\nSe [leyó el libro] en un día.",
+      "categoria": "Estructuras Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 16,
+      "titulo": "CD con 'tener' y 'haber'",
+      "contenido": "'Tener' puede llevar CD. 'Haber' como impersonal no lleva CD.",
+      "ejemplo": "Tengo [dos hermanos].\nHay [muchas personas] (hay es impersonal, 'muchas personas' es CD)",
+      "categoria": "Verbos Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 17,
+      "titulo": "CD con verbos de cambio",
+      "contenido": "Verbos como hacerse, volverse, ponerse no llevan CD, sino atributo.",
+      "ejemplo": "Se hizo [rico] (atributo, no CD)\nSe puso [contento] (atributo)",
+      "categoria": "Excepciones",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 18,
+      "titulo": "CD en oraciones interrogativas",
+      "contenido": "En preguntas, el CD puede ir al inicio con el pronombre correspondiente.",
+      "ejemplo": "¿[Qué] compraste? → Compré [un libro].\n¿[A quién] viste? → Vi [a María].",
+      "categoria": "Uso en Preguntas",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 19,
+      "titulo": "CD en oraciones exclamativas",
+      "contenido": "En exclamaciones, el CD puede ir al inicio con 'qué'.",
+      "ejemplo": "¡[Qué libro] tan interesante compraste!\n¡[Qué casa] más bonita tienen!",
+      "categoria": "Uso en Exclamaciones",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 20,
+      "titulo": "CD con pronombres interrogativos",
+      "contenido": "Los pronombres interrogativos 'qué', 'quién', 'cuál' pueden funcionar como CD.",
+      "ejemplo": "¿[Qué] quieres?\n¿[A quién] buscas?\n¿[Cuál] prefieres?",
+      "categoria": "Pronombres",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 21,
+      "titulo": "CD con pronombres relativos",
+      "contenido": "Los pronombres relativos 'que', 'quien', 'el cual' pueden ser CD en oraciones subordinadas.",
+      "ejemplo": "El libro [que] compré es interesante.\nLa persona [a quien] vi era mi vecino.",
+      "categoria": "Pronombres",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 22,
+      "titulo": "CD con infinitivos",
+      "contenido": "Los infinitivos pueden funcionar como CD.",
+      "ejemplo": "Quiero [comer].\nDeseo [viajar] por el mundo.",
+      "categoria": "Formas No Personales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 23,
+      "titulo": "CD con oraciones subordinadas",
+      "contenido": "Oraciones completivas pueden funcionar como CD.",
+      "ejemplo": "Creo [que vendrá mañana].\nDijo [que llegaría tarde].",
+      "categoria": "Oraciones Complejas",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 24,
+      "titulo": "CD con verbos de entendimiento",
+      "contenido": "Verbos como pensar, creer, saber suelen llevar oraciones subordinadas como CD.",
+      "ejemplo": "Pienso [que es buena idea].\nSé [que tienes razón].",
+      "categoria": "Verbos Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 25,
+      "titulo": "CD con verbos de comunicación",
+      "contenido": "Verbos como decir, preguntar, responder llevan CD de lo dicho.",
+      "ejemplo": "Dijo [que vendría].\nPreguntó [la hora].",
+      "categoria": "Verbos Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 26,
+      "titulo": "Posición del CD en la oración",
+      "contenido": "El CD puede ir antes o después del verbo. Antes suele duplicarse con pronombre.",
+      "ejemplo": "Compré [el libro] ayer.\n[El libro] [LO] compré ayer.",
+      "categoria": "Sintaxis",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 27,
+      "titulo": "CD con adverbios",
+      "contenido": "Los adverbios no pueden ser CD, modifican al verbo.",
+      "ejemplo": "Corrió [rápidamente] (adverbio, no CD).\nComió [mucho] (¿Cuánto? no es CD, es adverbio).",
+      "categoria": "Errores Comunes",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 28,
+      "titulo": "CD vs. Complemento de Régimen",
+      "contenido": "Algunos verbos exigen preposición fija (CReg). No es CD.",
+      "ejemplo": "Confío [en ti] (CReg, no CD)\nPienso [en María] (CReg)",
+      "categoria": "Diferenciación",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 29,
+      "titulo": "CD con verbos de movimiento",
+      "contenido": "Verbos de movimiento como ir, venir, llegar no suelen llevar CD.",
+      "ejemplo": "Fui [a Madrid] (CCL, no CD)\nLlegó [tarde] (CCT, no CD)",
+      "categoria": "Excepciones",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 30,
+      "titulo": "CD con 'haber' impersonal",
+      "contenido": "'Haber' impersonal significa 'existir' y lleva CD, no sujeto.",
+      "ejemplo": "Hay [muchas personas].\nHabía [problemas].",
+      "categoria": "Verbos Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 31,
+      "titulo": "CD con 'hacer' impersonal",
+      "contenido": "'Hacer' impersonal de fenómenos meteorológicos no lleva CD.",
+      "ejemplo": "Hace [frío] (CD).\nHace [tres años] (CD de tiempo).",
+      "categoria": "Verbos Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 32,
+      "titulo": "CD con verbos de medida",
+      "contenido": "Verbos como pesar, medir, costar llevan CD de medida.",
+      "ejemplo": "Pesa [50 kilos].\nMide [1.80 metros].\nCuesta [100 euros].",
+      "categoria": "Verbos Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 33,
+      "titulo": "CD con verbos de percepción física",
+      "contenido": "Verbos como doler, picar pueden llevar CD de la parte del cuerpo.",
+      "ejemplo": "Me duele [la cabeza].\nLe pica [la espalda].",
+      "categoria": "Verbos Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 34,
+      "titulo": "CD con verbos de estado",
+      "contenido": "Verbos como ser, estar, parecer no llevan CD, sino atributo.",
+      "ejemplo": "Es [médico] (atributo).\nEstá [cansado] (atributo).",
+      "categoria": "Excepciones",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 35,
+      "titulo": "CD en oraciones imperativas",
+      "contenido": "En imperativo, el CD puede ir después del verbo o antes con pronombre.",
+      "ejemplo": "Compra [el pan].\n[Cómpralo].",
+      "categoria": "Uso en Imperativos",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 36,
+      "titulo": "CD con perífrasis verbales",
+      "contenido": "En perífrasis, el CD puede ir con el verbo principal o con el auxiliar.",
+      "ejemplo": "Voy a comprar [el libro].\nLO voy a comprar.",
+      "categoria": "Estructuras Complejas",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 37,
+      "titulo": "CD con verbos en forma no personal",
+      "contenido": "Infinitivos y gerundios pueden llevar CD.",
+      "ejemplo": "Al [comprar el libro]...\nEstaba [leyendo el periódico].",
+      "categoria": "Formas No Personales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 38,
+      "titulo": "CD con verbos reflexivos",
+      "contenido": "En verbos reflexivos, el CD puede ser diferente del sujeto.",
+      "ejemplo": "Se lavó [las manos].\nSe peinó [el cabello].",
+      "categoria": "Estructuras Especiales",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 39,
+      "titulo": "CD con verbos recíprocos",
+      "contenido": "En verbos recíprocos, el CD puede ser mutuo.",
+      "ejemplo": "Se dieron [un abrazo].\nSe escribieron [cartas].",
+      "categoria": "Estructuras Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 40,
+      "titulo": "CD con 'lo' neutro",
+      "contenido": "El pronombre 'lo' puede referirse a ideas u oraciones completas.",
+      "ejemplo": "¿Sabes [que vendrá]? Sí, [LO] sé.\nEs interesante, [LO] creo.",
+      "categoria": "Pronombres",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 41,
+      "titulo": "CD en oraciones pasivas reflejas",
+      "contenido": "En pasivas con 'se', el CD es el sujeto paciente.",
+      "ejemplo": "Se venden [casas].\nSe alquilan [pisos].",
+      "categoria": "Transformaciones",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 42,
+      "titulo": "CD con verbos de opinión",
+      "contenido": "Verbos como considerar, juzgar pueden llevar CD + complemento predicativo.",
+      "ejemplo": "Considero [a Juan] [inteligente].\nLo considero [inteligente].",
+      "categoria": "Estructuras Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 43,
+      "titulo": "CD con verbos de designación",
+      "contenido": "Verbos como nombrar, elegir pueden tener CD + complemento.",
+      "ejemplo": "Nombraron [a Pedro] [presidente].\nLo nombraron [presidente].",
+      "categoria": "Estructuras Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 44,
+      "titulo": "CD con verbos de cambio de estado",
+      "contenido": "Verbos como convertir, transformar llevan CD + en + nuevo estado.",
+      "ejemplo": "Convirtió [el agua] [en vino].\nTransformó [la casa] [en museo].",
+      "categoria": "Estructuras Especiales",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 45,
+      "titulo": "CD en oraciones comparativas",
+      "contenido": "En comparaciones, el CD puede estar implícito.",
+      "ejemplo": "Compré [más libros] que tú.\nTiene [tantos amigos] como yo.",
+      "categoria": "Oraciones Complejas",
+      "nivel": 3,
+      "imagen": null
+    },
+    {
+      "id": 46,
+      "titulo": "CD con cuantificadores",
+      "contenido": "Los cuantificadores (mucho, poco, bastante) pueden ser CD.",
+      "ejemplo": "Comió [mucho].\nBebió [poco].",
+      "categoria": "Cuantificadores",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 47,
+      "titulo": "CD con indefinidos",
+      "contenido": "Pronombres indefinidos (algo, nada, alguien) pueden ser CD.",
+      "ejemplo": "Quiero [algo] de comer.\nNo vi [a nadie].",
+      "categoria": "Pronombres",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 48,
+      "titulo": "CD con demostrativos",
+      "contenido": "Los demostrativos pueden funcionar como CD.",
+      "ejemplo": "Quiero [este].\nCompra [esa].",
+      "categoria": "Pronombres",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 49,
+      "titulo": "CD con posesivos",
+      "contenido": "Los posesivos pueden ser CD.",
+      "ejemplo": "Quiero [el mío].\nPrefiero [la tuya].",
+      "categoria": "Pronombres",
+      "nivel": 2,
+      "imagen": null
+    },
+    {
+      "id": 50,
+      "titulo": "Resumen: Cómo identificar el CD",
+      "contenido": "1. Pregunta: ¿Qué? / ¿A quién?\n2. Sustitución: lo/la/los/las\n3. Voz pasiva: se convierte en sujeto\n4. No lleva preposición (excepto 'a' personal)",
+      "ejemplo": "Ejemplo completo:\n[Juan] [compró] [un libro] [para María]\nSujeto: Juan\nVerbo: compró\nCD: un libro (¿Qué compró?)\nCI: para María",
+      "categoria": "Resumen",
+      "nivel": 1,
+      "imagen": null
+    }
+  ]
+}
